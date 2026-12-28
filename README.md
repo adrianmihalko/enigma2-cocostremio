@@ -105,10 +105,15 @@ If a video still does not play, choose another one under Menu, **Player**.
 
 The [guide](docs/GUIDE.md) explains all settings, what is stored where, which services are asked, and how to run the tests or add a language.
 
-## Disclaimer
+## Legal disclaimer
 
-An independent project, not affiliated with Stremio, Nuvio or Simkl. It hosts no content. Use it only with media you are allowed to watch.
-Posters in the pictures belong to their owners.
+- **No media.** CocoStremio does not contain, host, upload, store or distribute any films, series, TV channels or other media files, and it comes with no links to copyrighted films or series. It is only a player and browser.
+- **Third-party add-ons.** Everything you see and play comes from add-ons and services that you choose and install yourself. They are run by others. The author has no control over them, does not check them and is not responsible for their content, legality or availability.
+- **What is set up at first.** Cinemeta (titles, descriptions, posters) and OpenSubtitles (subtitles). Neither provides streams. The built-in playback test only links to freely licensed Blender films on public servers.
+- **Your responsibility.** Use CocoStremio only with content that you have the right to access, and follow the laws of your country and the terms of the services you use. The author does not support or encourage piracy.
+- **Copyright complaints.** No media is hosted here, so none can be removed here. Please contact the add-on or the server that provides the content. For anything in this repository itself, open an issue.
+- **Trademarks.** This is an independent project, not affiliated with or endorsed by Stremio, Nuvio, Simkl, Vu+ or any other company named here. All names, logos and the posters in the screenshots belong to their owners.
+- **No warranty.** The software is provided as it is, and you use it at your own risk. See the [license](LICENSE).
 
 ## License
 
