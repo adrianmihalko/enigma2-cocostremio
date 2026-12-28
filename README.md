@@ -110,3 +110,7 @@ Posters in the pictures belong to their owners.
 
 [GPL-3.0](LICENSE). If you pass on a changed version, share its source under the same license.
 The CocoStremio name and logo are not covered, a changed version needs its own. See [NOTICE](NOTICE.md).
+
+## Support
+
+If you like CocoStremio, you can buy me a coffee: **[ko-fi.com/madrian](https://ko-fi.com/madrian)** ☕
