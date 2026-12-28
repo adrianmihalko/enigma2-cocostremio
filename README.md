@@ -3,6 +3,8 @@
 <p align="center"><b>A full Stremio client for Enigma2 receivers.</b><br>
 Your add-ons, posters, search and progress, right on the satellite box and its remote.</p>
 
+It started as a little AI proof-of-concept project, but it works really well.
+
 ![Home page](docs/screenshots/home.png)
 
 | | |
