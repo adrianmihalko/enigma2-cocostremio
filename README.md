@@ -113,4 +113,4 @@ The CocoStremio name and logo are not covered, a changed version needs its own. 
 
 ## Support
 
-If you like CocoStremio, you can buy me a coffee: **[ko-fi.com/madrian](https://ko-fi.com/madrian)** ☕
+If you like CocoStremio, you can buy me a coffee: **[ko-fi.com/nairdam](https://ko-fi.com/nairdam)** ☕
