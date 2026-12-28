@@ -54,7 +54,29 @@ Then restart the GUI (Menu, Standby / Restart, Restart GUI) and open **CocoStrem
 
 To update, do the same again, your settings stay. To remove it: `opkg remove enigma2-plugin-extensions-cocostremio`
 
-If a video does not play, look at Settings, Components: it shows missing players and can install them.
+### Additional components
+
+Some receivers lack parts that CocoStremio can use. Without them videos may not start or posters stay empty.
+
+**In the app:** press **Menu**, open **Components** (under General) and press **green** (Install missing). Restart the GUI when it asks.
+
+**Or by SSH / Telnet:**
+
+```sh
+opkg update
+for p in enigma2-plugin-systemplugins-serviceapp exteplayer3 libwebp libjpeg62 ca-certificates; do opkg install $p; done
+```
+
+| Package | What it is for |
+|---|---|
+| `enigma2-plugin-systemplugins-serviceapp` | Lets CocoStremio use the player exteplayer3 |
+| `exteplayer3` | Plays videos that the built-in player cannot, such as some large MKV files |
+| `libwebp` | Shows WebP pictures, without it many posters stay empty |
+| `libjpeg62` | Makes large covers load faster |
+| `ca-certificates` | Secure connections to add-ons and Nuvio |
+
+They come from the feed of your image. Not every image has all of them, CocoStremio also runs without the missing ones.
+If a video still does not play, choose another one under Menu, **Player**.
 
 ## Good to know
 
