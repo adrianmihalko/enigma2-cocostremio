@@ -54,6 +54,21 @@ Then restart the GUI (Menu, Standby / Restart, Restart GUI) and open **CocoStrem
 
 To update, do the same again, your settings stay. To remove it: `opkg remove enigma2-plugin-extensions-cocostremio`
 
+### Best way to set it up: use Nuvio
+
+Typing add-on addresses with a remote is no fun. Set everything up in [Nuvio](https://nuvio.tv) first, then bring it over:
+
+1. In Nuvio, on your phone or in the [browser](https://web.nuvio.tv), sign in, install your add-ons and arrange your home page.
+2. Check there that everything works and a video plays.
+3. In CocoStremio press **Menu**, open **Nuvio account** and sign in, with your phone (QR code) or with the remote.
+4. Choose your profile. Your add-ons, home page rows, collections, watch progress and "My list" appear on the receiver.
+
+Changed something in Nuvio later? Menu, Nuvio account, **Sync now** fetches it.
+
+CocoStremio plays only direct video links (http/https). A stream that is a torrent in Nuvio does not show up here. Profiles with a PIN and Nuvio's own plugins are not supported.
+
+You can also use CocoStremio without an account: press **yellow** (Add-ons) and add them from your phone.
+
 ### Additional components
 
 Some receivers lack parts that CocoStremio can use. Without them videos may not start or posters stay empty.
