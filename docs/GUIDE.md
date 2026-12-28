@@ -90,6 +90,10 @@ The sign-ins are kept the same way in `nuvio.json` and `simkl.json`. The Nuvio p
 
 `logo/make.py` draws every logo file. `logo/dog.png` is the dog of the Coconut logo.
 
+## Building it yourself
+
+`python3 build.py` makes the `.ipk` in `dist/`. `./deploy.sh BOX_ADDRESS` also installs it over ssh and restarts the GUI, unless a recording is running.
+
 ## Tests
 
     python3 tests/test_core.py

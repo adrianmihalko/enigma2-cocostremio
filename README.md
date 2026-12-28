@@ -37,17 +37,24 @@ Your add-ons, posters, search and progress, right on the satellite box and its r
 
 ## Install
 
-You need a receiver whose image uses **Python 3**. Tested on a Vu+ Uno 4K.
+**[Download the .ipk](https://github.com/adrianmihalko/enigma2-cocostremio/releases/latest/download/enigma2-plugin-extensions-cocostremio_all.ipk)** (the image of your receiver must use Python 3, tested on a Vu+ Uno 4K)
 
-On a computer with Python 3, with the address of your receiver:
+**The quick way:** connect to the receiver by SSH or Telnet and paste this:
 
-    ./deploy.sh BOX_ADDRESS
+```sh
+cd /tmp
+wget https://github.com/adrianmihalko/enigma2-cocostremio/releases/latest/download/enigma2-plugin-extensions-cocostremio_all.ipk
+opkg update
+opkg install enigma2-plugin-extensions-cocostremio_all.ipk
+```
 
-This builds the package, installs it over ssh and restarts the GUI, unless a recording is running. Then open CocoStremio from the plugin menu.
+**With FTP:** copy the `.ipk` to `/tmp` on the receiver, then run the last two lines above.
 
-Or build it with `python3 build.py`, copy the `.ipk` from `dist/` to the receiver, run `opkg install` on it and restart the GUI.
+Then restart the GUI (Menu, Standby / Restart, Restart GUI) and open **CocoStremio** from the plugin menu.
 
-The package recommends ServiceApp, exteplayer3, libwebp, libjpeg62 and ca-certificates. Settings, Components shows what is missing and can install it.
+To update, do the same again, your settings stay. To remove it: `opkg remove enigma2-plugin-extensions-cocostremio`
+
+If a video does not play, look at Settings, Components: it shows missing players and can install them.
 
 ## Good to know
 
