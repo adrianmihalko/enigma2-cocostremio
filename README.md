@@ -5,6 +5,8 @@ Your add-ons, posters, search and progress, right on the satellite box and its r
 
 It started as a little AI proof-of-concept project, but it works really well.
 
+**Tested on:** Vu+ Uno 4K. Other receivers should work if their image uses Python 3.
+
 ![Home page](docs/screenshots/home.png)
 
 | | |
